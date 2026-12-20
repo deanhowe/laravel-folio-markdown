@@ -1,0 +1,46 @@
+{
+    "name": "deanhowe/moof-folio-markdown",
+    "license": "MIT",
+    "require": {
+        "php": "^8.4",
+        "embed/embed": "^4.4.17",
+        "ezyang/htmlpurifier": "^4.18",
+        "giberti/commonmark-emoji-extension": "^1.4",
+        "ijpatricio/mingle": "^v0.0.21|^v0.0.22",
+        "illuminate/console": "^10.15|^11.0|^12.0.0|^13.0",
+        "illuminate/container": "^10.15|^11.0|^12.0.0|^13.0",
+        "illuminate/contracts": "^10.15|^11.0|^12.0.0|^13.0",
+        "illuminate/filesystem": "^10.15|^11.0|^12.0.0|^13.0",
+        "illuminate/pipeline": "^10.15|^11.0|^12.0.0|^13.0",
+        "illuminate/routing": "^10.15|^11.0|^12.0.0|^13.0",
+        "illuminate/support": "^10.15|^11.0|^12.0.0|^13.0",
+        "illuminate/view": "^10.15|^11.0|^12.0.0|^13.0",
+        "spatie/commonmark-shiki-highlighter": "^2.5.1",
+        "spatie/image": "^3.8.5",
+        "spatie/laravel-data": "^4.17.0",
+        "spatie/laravel-markdown": "^2.7.1",
+        "spatie/shiki-php": "^2.3.2",
+        "spatie/yaml-front-matter": "^2.1.0",
+        "stevebauman/purify": "^6.3.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Moof\\FolioMarkdown\\": "src/"
+        },
+        "files": [
+            "functions.php"
+        ]
+    },
+    "description": "Route Markdown pages with YAML front matter in a Laravel application.",
+    "type": "library",
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Moof\\FolioMarkdown\\FolioMarkdownServiceProvider"
+            ],
+            "aliases": {
+                "FolioMarkdown": "Moof\\FolioMarkdown\\Facades\\FolioMarkdown"
+            }
+        }
+    }
+}
